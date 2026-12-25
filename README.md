@@ -1,7 +1,7 @@
 <a href="https://son2240.github.io">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/ai-for-x-dark.svg">
-    <img src="assets/ai-for-x-light.svg" alt="AI for X" width="460">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/son2240/son2240/raw/main/assets/ai-for-x-dark.svg">
+    <img src="https://github.com/son2240/son2240/raw/main/assets/ai-for-x-light.svg" alt="AI for X" width="460">
   </picture>
 </a>
 
